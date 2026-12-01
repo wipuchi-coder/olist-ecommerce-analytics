@@ -1,4 +1,4 @@
-# Relational model
+# Modelo relacional
 
 ```mermaid
 erDiagram
@@ -63,4 +63,4 @@ erDiagram
     }
 ```
 
-Customer ID identifies a source customer record. Customer unique ID links records belonging to the same buyer. Child rows for items, payments and reviews are optional.
+El ID de cliente identifica un registro de cliente de origen. La identificación única del cliente vincula registros que pertenecen al mismo comprador. Las filas secundarias para artículos, pagos y reseñas son opcionales.
